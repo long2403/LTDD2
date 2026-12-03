@@ -1,8 +1,8 @@
+// Ham nay dang ky component goc cho ca Expo Go va ban native.
 import { registerRootComponent } from 'expo';
 
+// Import giao dien goc cua ung dung.
 import App from './App';
 
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
+// Expo tu dong goi AppRegistry va chuan bi moi truong chay phu hop.
 registerRootComponent(App);
